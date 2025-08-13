@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <header>
+    <h1>Charakterbogen</h1>
+  </header>
+  <body>
+    <main>
+ <form action="url" method="POST">
+
+      <div class="slogan"><Deine Stärken>
+        <div>
+          <label>
+            Dein Name:
+            <input
+            type="text"
+            name="name"
+            placeholder="Schlumpfine"
+            pattern="[a-z]"
+            required
+            minlength="2"
+            />
+          </div>
+      </label>
+
+      <label>
+            Dein Lieblingsfach:
+            <input
+            type="text"
+            name="name"
+            placeholder=""
+            pattern="[a-z,0-9,@,.]"
+            required
+            minlength="2"
+            />
+        </label>
+    </div>
+    <div>
+<label>
+  Deine Hobbys:
+  <input type="checkbox" name="hobbies" value="lesen" />
+  Lesen
+</label>
+<label>
+  <input type="checkbox" name="hobbies" value="sport" />
+  Sport
+</label>
+<label>
+  <input type="checkbox" name="hobbies" value="zocken" />
+  Kochen
+</label>
+        </div>
+
+    </main>
+  </body>
+</html>
